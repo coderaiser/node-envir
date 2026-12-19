@@ -25,6 +25,7 @@ import envir from 'envir';
 const {env, cwd} = process;
 
 envir(env.PATH, cwd(), require('./package'));
+
 // returns
 ({
     npm_package_config_hello: 'world',

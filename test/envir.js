@@ -1,5 +1,5 @@
 import test from 'supertape';
-import tryCatch from 'try-catch';
+import {tryCatch} from 'try-catch';
 import envir from '../lib/envir.js';
 
 test('envir: no pathEnv', (t) => {
@@ -26,6 +26,7 @@ test('envir: no info', (t) => {
 test('envir: base', (t) => {
     const name = 'hello';
     const version = '1.0.0';
+    
     const config = {
         hello: 'world',
     };
