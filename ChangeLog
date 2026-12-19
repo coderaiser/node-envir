@@ -1,3 +1,16 @@
+2026.12.19, v4.0.0
+
+feature:
+- 5f97bc3 envir: try-catch v4.1.1
+- 48cf0f0 envir: supertape v13.6.2
+- ad8e02e envir: putout v42.28.2
+- da2e09a envir: madrun v13.0.4
+- 90ba4a5 envir: jessy v5.0.1
+- 3b5d7c7 envir: eslint-plugin-putout v32.0.1
+- a47aa86 envir: eslint v10.17.0
+- ccfd28e envir: superc8 v12.7.0
+- 3d829ff drop support of node < 22
+
 2025.02.18, v3.0.3
 
 fix:
