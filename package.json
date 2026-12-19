@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "all-object-keys": "^3.0.0",
-    "jessy": "^3.0.0"
+    "jessy": "^5.0.1"
   },
   "license": "MIT",
   "engines": {
