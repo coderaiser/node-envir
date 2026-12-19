@@ -37,6 +37,6 @@
     "putout": "^42.28.2",
     "superc8": "^12.7.0",
     "supertape": "^13.6.2",
-    "try-catch": "^3.0.1"
+    "try-catch": "^4.1.1"
   }
 }
